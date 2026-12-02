@@ -13,7 +13,7 @@ TASK-19/
 │   └── main.go      # Concurrent Bank Account Transactions
 ├── question3/
 │   └── main.go      # Concurrent Order Processing System
-├── output/          # Terminal output screenshots
+├── Output/          # Terminal output screenshots
 └── README.md
 ```
 
@@ -49,7 +49,7 @@ go run ./question3
 
 **Output Screenshot:**
 
-![Question 1 Output](output/Screenshot%202026-12-02%20153710.png)
+![Question 1 Output](Output/Screenshot%202026-12-02%20153710.png)
 
 ---
 
@@ -62,7 +62,7 @@ go run ./question3
 
 **Output Screenshot:**
 
-![Question 2 Output](output/Screenshot%202026-12-02%20153732.png)
+![Question 2 Output](Output/Screenshot%202026-12-02%20153732.png)
 
 ---
 
@@ -75,6 +75,6 @@ go run ./question3
 
 **Output Screenshots:**
 
-![Question 3 Output - Part 1](output/Screenshot%202026-12-02%20153806.png)
+![Question 3 Output - Part 1](Output/Screenshot%202026-12-02%20153806.png)
 
-![Question 3 Output - Part 2](output/Screenshot%202026-12-02%20153822.png)
+![Question 3 Output - Part 2](Output/Screenshot%202026-12-02%20153822.png)
